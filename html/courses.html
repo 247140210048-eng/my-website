@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Khám phá các khóa học lập trình tại EduCode.">
+  <title>Khóa học | EduCode</title>
+  <link rel="stylesheet" href="../css/common.css"><link rel="stylesheet" href="../css/courses.css">
+</head>
+<body>
+<header class="site-header"><div class="container header-inner">
+  <a class="brand" href="index.html"><span class="brand-icon">E</span><span>EduCode</span></a>
+  <nav class="main-nav" aria-label="Điều hướng chính">
+    <a class="nav-link" href="index.html">Trang chủ</a><a class="nav-link active" href="courses.html">Khóa học</a><a class="nav-link" href="practice.html">Bài tập</a>
+  </nav><a class="btn btn-primary header-cta" href="practice.html">Luyện tập ngay</a>
+</div></header>
+<main>
+<section class="catalog-hero"><div class="container catalog-hero__inner">
+ <div><span class="eyebrow">HỌC TẬP THEO LỘ TRÌNH</span><h1>Chọn khóa học phù hợp,<br><span>phát triển kỹ năng lập trình</span></h1>
+ <p>Từ những dòng code đầu tiên đến tư duy giải quyết vấn đề. Học theo từng chủ đề, từng cấp độ và tiến độ của riêng bạn.</p>
+ <a class="btn btn-primary" href="#course-catalog">Khám phá khóa học <span>→</span></a></div>
+ <div class="catalog-hero__art"><div class="code-window"><div class="window-dots"><i></i><i></i><i></i></div><code><span>def</span> learn_to_code():<br>&nbsp;&nbsp;skills = [<b>"logic"</b>, <b>"practice"</b>]<br>&nbsp;&nbsp;<span>return</span> skills</code><div class="code-window__caption">Your journey starts here.</div></div></div>
+</div></section>
+<section class="catalog-stats"><div class="container catalog-stats__grid">
+ <div><strong>08</strong><span>Khóa học mẫu</span></div><div><strong>04</strong><span>Lĩnh vực</span></div><div><strong>03</strong><span>Cấp độ</span></div><div><strong>100%</strong><span>Học theo nhịp độ riêng</span></div>
+</div></section>
+<section class="section" id="course-catalog"><div class="container">
+ <div class="section-heading"><span class="section-subtitle">THƯ VIỆN HỌC TẬP</span><h2 class="section-title">Tìm khóa học dành cho bạn</h2><p class="section-description">Tìm theo tên, lĩnh vực hoặc lọc theo trình độ để nhanh chóng chọn nội dung phù hợp.</p></div>
+ <div class="catalog-toolbar">
+  <label class="search-field"><span aria-hidden="true">⌕</span><input id="course-search" type="search" placeholder="Tìm tên khóa học, ngôn ngữ..." aria-label="Tìm khóa học"></label>
+  <label class="sort-field">Sắp xếp
+   <select id="course-sort"><option value="featured">Đề xuất</option><option value="name">Tên A–Z</option><option value="duration">Thời lượng</option></select>
+  </label>
+ </div>
+ <div class="category-chips" role="group" aria-label="Lọc theo lĩnh vực">
+  <button class="chip is-active" type="button" data-category="all">Tất cả</button><button class="chip" type="button" data-category="Ngôn ngữ lập trình">Ngôn ngữ lập trình</button><button class="chip" type="button" data-category="Phát triển Web">Phát triển Web</button><button class="chip" type="button" data-category="Thuật toán">Thuật toán</button><button class="chip" type="button" data-category="Trí tuệ nhân tạo">Trí tuệ nhân tạo</button><button class="chip" type="button" data-category="Cơ sở dữ liệu">Cơ sở dữ liệu</button>
+ </div>
+ <div class="catalog-layout">
+  <aside class="filter-panel">
+   <div class="filter-panel__heading"><h3>Bộ lọc</h3><button id="course-reset" class="text-button" type="button">Đặt lại</button></div>
+   <fieldset class="filter-group"><legend>Trình độ</legend>
+    <label><input type="checkbox" name="level" value="Cơ bản"> Cơ bản</label><label><input type="checkbox" name="level" value="Trung cấp"> Trung cấp</label><label><input type="checkbox" name="level" value="Nâng cao"> Nâng cao</label>
+   </fieldset>
+   <fieldset class="filter-group"><legend>Thời lượng</legend>
+    <label><input type="checkbox" name="duration" value="short"> Dưới 15 giờ</label><label><input type="checkbox" name="duration" value="long"> Từ 15 giờ trở lên</label>
+   </fieldset>
+   <p class="filter-hint">Có thể kết hợp tìm kiếm, lĩnh vực và trình độ.</p>
+  </aside>
+  <div class="catalog-results">
+   <div class="results-heading"><strong id="course-result-count">8 khóa học</strong><span>Các khóa học nổi bật</span></div>
+   <div class="course-grid" id="course-list">
+    <article class="course-card" data-course-id="python" data-title="Lập trình Python cơ bản" data-category="Ngôn ngữ lập trình" data-level="Cơ bản" data-hours="12"><a class="course-card__image course-card__image--python" href="course_detail.html?id=python"><img src="../assets/images/course_python.svg" alt="Minh họa Python"></a><div class="course-card__body"><span class="course-card__category">Ngôn ngữ lập trình</span><h3><a href="course_detail.html?id=python">Lập trình Python cơ bản</a></h3><p>Làm quen với biến, kiểu dữ liệu, điều kiện, vòng lặp và hàm.</p><div class="course-card__meta"><span>9 bài học</span><span>12 giờ</span><span>Cơ bản</span></div><a class="course-card__link" href="course_detail.html?id=python">Xem khóa học →</a></div></article>
+    <article class="course-card" data-course-id="cpp" data-title="Lập trình C++ từ cơ bản" data-category="Ngôn ngữ lập trình" data-level="Cơ bản" data-hours="20"><a class="course-card__image course-card__image--cpp" href="course_detail.html?id=cpp"><img src="../assets/images/course_cpp.svg" alt="Minh họa C++"></a><div class="course-card__body"><span class="course-card__category">Ngôn ngữ lập trình</span><h3><a href="course_detail.html?id=cpp">Lập trình C++ từ cơ bản</a></h3><p>Học cú pháp C++, cấu trúc điều khiển, mảng và hàm.</p><div class="course-card__meta"><span>9 bài học</span><span>20 giờ</span><span>Cơ bản</span></div><a class="course-card__link" href="course_detail.html?id=cpp">Xem khóa học →</a></div></article>
+    <article class="course-card" data-course-id="web" data-title="Thiết kế Website với HTML CSS" data-category="Phát triển Web" data-level="Cơ bản" data-hours="14"><a class="course-card__image course-card__image--web" href="course_detail.html?id=web"><img src="../assets/images/course_web.svg" alt="Minh họa Web"></a><div class="course-card__body"><span class="course-card__category">Phát triển Web</span><h3><a href="course_detail.html?id=web">Thiết kế Website với HTML &amp; CSS</a></h3><p>Xây dựng cấu trúc, thiết kế giao diện và bố cục responsive.</p><div class="course-card__meta"><span>9 bài học</span><span>14 giờ</span><span>Cơ bản</span></div><a class="course-card__link" href="course_detail.html?id=web">Xem khóa học →</a></div></article>
+    <article class="course-card" data-course-id="javascript" data-title="JavaScript nền tảng và tương tác Web" data-category="Phát triển Web" data-level="Cơ bản" data-hours="18"><a class="course-card__image course-card__image--js" href="course_detail.html?id=javascript"><img src="../assets/images/course_javascript.svg" alt="Minh họa JavaScript"></a><div class="course-card__body"><span class="course-card__category">Phát triển Web</span><h3><a href="course_detail.html?id=javascript">JavaScript nền tảng và tương tác Web</a></h3><p>Tìm hiểu biến, hàm, sự kiện và cách tạo tương tác website.</p><div class="course-card__meta"><span>9 bài học</span><span>18 giờ</span><span>Cơ bản</span></div><a class="course-card__link" href="course_detail.html?id=javascript">Xem khóa học →</a></div></article>
+    <article class="course-card" data-course-id="algorithm" data-title="Thuật toán và cấu trúc dữ liệu" data-category="Thuật toán" data-level="Trung cấp" data-hours="24"><a class="course-card__image course-card__image--algorithm" href="course_detail.html?id=algorithm"><img src="../assets/images/course_algorithm.svg" alt="Minh họa thuật toán"></a><div class="course-card__body"><span class="course-card__category">Thuật toán</span><h3><a href="course_detail.html?id=algorithm">Thuật toán và cấu trúc dữ liệu</a></h3><p>Nắm vững tìm kiếm, sắp xếp và các cấu trúc dữ liệu phổ biến.</p><div class="course-card__meta"><span>9 bài học</span><span>24 giờ</span><span>Trung cấp</span></div><a class="course-card__link" href="course_detail.html?id=algorithm">Xem khóa học →</a></div></article>
+    <article class="course-card" data-course-id="java" data-title="Lập trình Java cơ bản" data-category="Ngôn ngữ lập trình" data-level="Trung cấp" data-hours="22"><a class="course-card__image course-card__image--java" href="course_detail.html?id=java"><img src="../assets/images/course_java.svg" alt="Minh họa Java"></a><div class="course-card__body"><span class="course-card__category">Ngôn ngữ lập trình</span><h3><a href="course_detail.html?id=java">Lập trình Java cơ bản</a></h3><p>Tiếp cận Java và lập trình hướng đối tượng qua ví dụ.</p><div class="course-card__meta"><span>9 bài học</span><span>22 giờ</span><span>Trung cấp</span></div><a class="course-card__link" href="course_detail.html?id=java">Xem khóa học →</a></div></article>
+    <article class="course-card" data-course-id="database" data-title="SQL và quản trị cơ sở dữ liệu" data-category="Cơ sở dữ liệu" data-level="Cơ bản" data-hours="16"><a class="course-card__image course-card__image--database" href="course_detail.html?id=database"><img src="../assets/images/course_database.svg" alt="Minh họa cơ sở dữ liệu"></a><div class="course-card__body"><span class="course-card__category">Cơ sở dữ liệu</span><h3><a href="course_detail.html?id=database">SQL và quản trị cơ sở dữ liệu</a></h3><p>Truy vấn, quản lý và tổ chức dữ liệu bằng SQL.</p><div class="course-card__meta"><span>9 bài học</span><span>16 giờ</span><span>Cơ bản</span></div><a class="course-card__link" href="course_detail.html?id=database">Xem khóa học →</a></div></article>
+    <article class="course-card" data-course-id="ai" data-title="Nhập môn trí tuệ nhân tạo" data-category="Trí tuệ nhân tạo" data-level="Trung cấp" data-hours="30"><a class="course-card__image course-card__image--ai" href="course_detail.html?id=ai"><img src="../assets/images/course_ai.svg" alt="Minh họa trí tuệ nhân tạo"></a><div class="course-card__body"><span class="course-card__category">Trí tuệ nhân tạo</span><h3><a href="course_detail.html?id=ai">Nhập môn trí tuệ nhân tạo</a></h3><p>Khám phá AI, học máy và các ứng dụng thực tiễn.</p><div class="course-card__meta"><span>9 bài học</span><span>30 giờ</span><span>Trung cấp</span></div><a class="course-card__link" href="course_detail.html?id=ai">Xem khóa học →</a></div></article>
+   </div>
+   <div class="empty-state" id="course-empty" hidden><strong>Không tìm thấy khóa học phù hợp</strong><p>Hãy thử từ khóa hoặc điều kiện lọc khác.</p></div>
+  </div>
+ </div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container footer-content"><div class="footer-brand"><a class="brand" href="index.html"><span class="brand-icon">E</span><span style="color:#fff">EduCode</span></a><p>Nền tảng học lập trình, thực hành và phát triển tư duy công nghệ.</p></div><div><h3>Khám phá</h3><a href="index.html">Trang chủ</a><a href="courses.html">Khóa học</a><a href="practice.html">Bài tập</a></div><div><h3>Học tập</h3><a href="practice.html">Kho bài tập</a><a href="course_detail.html">Lộ trình học</a></div></div><div class="container footer-bottom">© 2026 EduCode. Nội dung minh họa phục vụ đồ án.</div></footer>
+<script src="../js/catalog.js" defer></script>
+</body></html>

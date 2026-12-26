@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#ea580c"/></linearGradient><linearGradient id="glow"><stop stop-color="#ea580c" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="900" height="500" fill="url(#bg)"/><circle cx="760" cy="90" r="230" fill="url(#glow)" opacity=".7"/>
+<rect x="38" y="38" width="824" height="424" rx="26" fill="#0b1220" fill-opacity=".45" stroke="#ffffff" stroke-opacity=".22"/>
+<rect x="68" y="75" width="470" height="350" rx="18" fill="#111827" stroke="#ffffff" stroke-opacity=".18"/>
+<circle cx="94" cy="100" r="6" fill="#fb7185"/><circle cx="116" cy="100" r="6" fill="#fbbf24"/><circle cx="138" cy="100" r="6" fill="#34d399"/>
+<text x="48" y="170" font-family="monospace" font-size="16" fill="#cbd5e1">class Main {</text><text x="48" y="200" font-family="monospace" font-size="16" fill="#cbd5e1">  public static void</text><text x="48" y="230" font-family="monospace" font-size="16" fill="#cbd5e1">  main(String[] args) {</text><text x="48" y="260" font-family="monospace" font-size="16" fill="#cbd5e1">    System.out.println();</text><text x="48" y="290" font-family="monospace" font-size="16" fill="#cbd5e1">  }</text><text x="48" y="320" font-family="monospace" font-size="16" fill="#cbd5e1">}</text>
+<text x="585" y="235" text-anchor="middle" font-family="Arial,sans-serif" font-size="112" font-weight="700" fill="#fff">Java</text>
+<text x="585" y="315" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#fff">Java</text>
+<text x="585" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#e2e8f0">Lập trình hướng đối tượng</text>
+</svg>
