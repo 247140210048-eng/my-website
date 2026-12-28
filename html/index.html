@@ -1,15 +1,16 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description"
         content="EduCode - Nền tảng học lập trình trực tuyến, giới thiệu khóa học, bài học lý thuyết và bài tập thực hành lập trình.">
 
     <title>EduCode - Học lập trình trực tuyến</title>
+
+    <!-- FontAwesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <!-- CSS chung -->
     <link rel="stylesheet" href="../css/common.css">
@@ -19,13 +20,10 @@
 </head>
 
 <body>
-
     <!-- =================================================
          1. HEADER
     ================================================== -->
-
     <header class="site-header">
-
         <div class="container header-inner">
 
             <!-- Logo -->
@@ -38,37 +36,29 @@
             <nav class="main-nav" aria-label="Điều hướng chính">
                 <a class="nav-link active" href="index.html">Trang chủ</a>
                 <a class="nav-link" href="courses.html">Khóa học</a>
-                <a class="nav-link" href="practice.html">Bài tập</a>
+                <a class="nav-link" href="practice.html">Luyện tập</a>
+                <div class="nav-dropdown">
+                    <a class="nav-link" style="cursor: default;">Hỗ trợ <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#">Câu hỏi thường gặp</a>
+                        <a href="#">Điều khoản sử dụng</a>
+                        <a href="#">Chính sách bảo mật</a>
+                    </div>
+                </div>
+                <a class="nav-link" href="#">Về chúng tôi</a>
             </nav>
-
-            <!-- Header action -->
-            <div class="header-actions">
-
-                <a href="courses.html" class="btn btn-primary">
-                    Khám phá ngay
-                </a>
-
-            </div>
-
         </div>
-
     </header>
 
-
     <main>
-
         <!-- =================================================
-             2. HERO SECTION
+             2. GIỚI THIỆU CHUNG (HERO SECTION)
         ================================================== -->
-
         <section class="hero">
-
             <div class="container hero-content">
-
                 <div class="hero-text">
-
                     <span class="hero-label">
-                        🚀 NỀN TẢNG HỌC LẬP TRÌNH TRỰC TUYẾN
+                        <i class="fa-solid fa-rocket"></i> NỀN TẢNG HỌC LẬP TRÌNH TRỰC TUYẾN
                     </span>
 
                     <h1 class="hero-title">
@@ -84,135 +74,39 @@
                     </p>
 
                     <div class="hero-actions">
-
-                        <a href="courses.html" class="btn btn-primary">
-                            Khám phá khóa học
-                        </a>
-
-                        <a href="practice.html" class="btn btn-outline">
-                            Thử sức ngay
-                        </a>
-
+                        <a href="courses.html" class="btn btn-primary">Khám phá khóa học</a>
+                        <a href="practice.html" class="btn btn-outline">Thử sức ngay</a>
                     </div>
 
                     <div class="hero-highlights">
-
-                        <span>✓ Học theo lộ trình</span>
-                        <span>✓ Thực hành thường xuyên</span>
-
+                        <span><i class="fa-solid fa-check"></i> Học theo lộ trình</span>
+                        <span><i class="fa-solid fa-check"></i> Thực hành thường xuyên</span>
                     </div>
-
                 </div>
 
 
                 <div class="hero-image">
-
-                    <img
-                        src="../assets/images/courses_banner.svg"
-                        alt="Minh họa học lập trình trên EduCode"
-                    >
-
+                    <img src="../assets/images/courses_banner.svg" alt="Minh họa học lập trình trên EduCode">
                 </div>
-
             </div>
-
         </section>
 
-
         <!-- =================================================
-             3. STATISTICS SECTION
+             3. THÔNG TIN VỀ EDUCODE (INTRODUCTION SECTION)
         ================================================== -->
-
-        <section class="stats-section">
-
-            <div class="container">
-
-                <div class="stats-grid">
-
-                    <div class="stat-item">
-
-                        <div class="stat-icon">📚</div>
-
-                        <strong class="stat-number">08</strong>
-
-                        <span class="stat-label">
-                            Khóa học mẫu
-                        </span>
-
-                    </div>
-
-
-                    <div class="stat-item">
-
-                        <div class="stat-icon">👨‍💻</div>
-
-                        <strong class="stat-number">72</strong>
-
-                        <span class="stat-label">
-                            Bài học trong lộ trình
-                        </span>
-
-                    </div>
-
-
-                    <div class="stat-item">
-
-                        <div class="stat-icon">💻</div>
-
-                        <strong class="stat-number">08</strong>
-
-                        <span class="stat-label">
-                            Bài tập luyện tập
-                        </span>
-
-                    </div>
-
-
-                    <div class="stat-item">
-
-                        <div class="stat-icon">🏆</div>
-
-                        <strong class="stat-number">03</strong>
-
-                        <span class="stat-label">
-                            Khu vực nội dung chính
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =================================================
-             4. INTRODUCTION SECTION
-        ================================================== -->
-
         <section class="intro-section section">
-
             <div class="container intro-content">
-
                 <div class="intro-image">
-
-                    <img
-                        src="../assets/images/course_ai.svg"
-                        alt="Học viên học tập và thực hành lập trình"
-                    >
-
+                    <img src="../assets/images/course_ai.svg" alt="Học viên học tập và thực hành lập trình">
                 </div>
-
 
                 <div class="intro-text">
-
                     <span class="section-label">
                         VỀ EDUCODE
                     </span>
 
                     <h2 class="section-title">
-                        Học lập trình không chỉ là viết code
+                        Học lập trình bài bản để rèn luyện tư duy logic và giải quyết vấn đề
                     </h2>
 
                     <p>
@@ -228,94 +122,56 @@
                         và phát triển kỹ năng giải quyết vấn đề.
                     </p>
 
-
                     <div class="intro-highlights">
-
                         <div>
-                            <span class="highlight-icon">✓</span>
+                            <span class="highlight-icon"><i class="fa-solid fa-check"></i></span>
                             <span>Lộ trình học tập rõ ràng</span>
                         </div>
-
                         <div>
-                            <span class="highlight-icon">✓</span>
+                            <span class="highlight-icon"><i class="fa-solid fa-check"></i></span>
                             <span>Nội dung từ cơ bản đến nâng cao</span>
                         </div>
-
                         <div>
-                            <span class="highlight-icon">✓</span>
+                            <span class="highlight-icon"><i class="fa-solid fa-check"></i></span>
                             <span>Kết hợp học tập và thực hành</span>
                         </div>
-
                     </div>
 
-
-                    <a href="courses.html" class="btn btn-primary">
-                        Tìm hiểu khóa học
-                    </a>
-
+                    <a href="courses.html" class="btn btn-primary">Tìm hiểu khóa học</a>
                 </div>
-
             </div>
-
         </section>
 
-
         <!-- =================================================
-             5. FEATURED COURSES
+             4. KHOÁ HỌC NỔI BẬT (FEATURED COURSES)
         ================================================== -->
-
         <section class="featured-section section">
-
             <div class="container">
 
                 <div class="section-heading">
-
                     <div>
-                        <span class="section-label">
-                            KHÓA HỌC NỔI BẬT
-                        </span>
-
-                        <h2 class="section-title">
-                            Bắt đầu hành trình lập trình
-                        </h2>
-
+                        <span class="section-label">KHÓA HỌC NỔI BẬT</span>
+                        <h2 class="section-title">Bắt đầu hành trình lập trình</h2>
                         <p class="section-description">
                             Lựa chọn khóa học phù hợp và xây dựng
                             nền tảng kiến thức của bạn.
                         </p>
                     </div>
 
-                    <a href="courses.html" class="view-all-link">
-                        Xem tất cả →
-                    </a>
-
+                    <a href="courses.html" class="view-all-link">Xem tất cả <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
 
 
                 <div class="course-grid">
-
                     <!-- Course 1 -->
                     <article class="course-card">
-
                         <div class="course-card-image">
-
-                            <img
-                                src="../assets/images/course_python.svg"
-                                alt="Khóa học Python"
-                            >
-
+                            <img src="../assets/images/course_python.svg" alt="Khóa học Python">
                         </div>
 
                         <div class="course-card-body">
-
-                            <span class="course-category">
-                                Ngôn ngữ lập trình
-                            </span>
-
-                            <h3 class="course-card-title">
-                                Lập trình Python cơ bản
-                            </h3>
-
+                            <span class="course-category">Ngôn ngữ lập trình</span>
+                            <h3 class="course-card-title">Lập trình Python cơ bản</h3>
                             <p class="course-card-description">
                                 Làm quen với Python, biến, kiểu dữ liệu,
                                 cấu trúc điều khiển và các kiến thức
@@ -323,50 +179,27 @@
                             </p>
 
                             <div class="course-meta">
-                                <span>📖 12 bài học</span>
-                                <span>⏱ 15 giờ</span>
+                                <span><i class="fa-solid fa-book-open"></i> 12 bài học</span>
+                                <span><i class="fa-regular fa-clock"></i> 15 giờ</span>
                             </div>
 
                             <div class="course-card-footer">
-
-                                <span class="course-price">
-                                    Miễn phí
-                                </span>
-
-                                <a href="course_detail.html"
-                                    class="course-link">
-                                    Chi tiết →
-                                </a>
-
+                                <span class="course-price">Miễn phí</span>
+                                <a href="course_detail.html?id=python" class="course-link">Chi tiết <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
-
                         </div>
-
                     </article>
 
 
                     <!-- Course 2 -->
                     <article class="course-card">
-
                         <div class="course-card-image">
-
-                            <img
-                                src="../assets/images/course_cpp.svg"
-                                alt="Khóa học C++"
-                            >
-
+                            <img src="../assets/images/course_cpp.svg" alt="Khóa học C++">
                         </div>
 
                         <div class="course-card-body">
-
-                            <span class="course-category">
-                                Ngôn ngữ lập trình
-                            </span>
-
-                            <h3 class="course-card-title">
-                                Lập trình C++ từ cơ bản
-                            </h3>
-
+                            <span class="course-category">Ngôn ngữ lập trình</span>
+                            <h3 class="course-card-title">Lập trình C++ từ cơ bản</h3>
                             <p class="course-card-description">
                                 Tìm hiểu cú pháp C++, câu lệnh,
                                 hàm, mảng và các thuật toán
@@ -374,50 +207,26 @@
                             </p>
 
                             <div class="course-meta">
-                                <span>📖 15 bài học</span>
-                                <span>⏱ 20 giờ</span>
+                                <span><i class="fa-solid fa-book-open"></i> 15 bài học</span>
+                                <span><i class="fa-regular fa-clock"></i> 20 giờ</span>
                             </div>
 
                             <div class="course-card-footer">
-
-                                <span class="course-price">
-                                    Miễn phí
-                                </span>
-
-                                <a href="course_detail.html"
-                                    class="course-link">
-                                    Chi tiết →
-                                </a>
-
+                                <span class="course-price">329.000đ</span>
+                                <a href="course_detail.html?id=cpp" class="course-link">Chi tiết <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
-
                         </div>
-
                     </article>
-
 
                     <!-- Course 3 -->
                     <article class="course-card">
-
                         <div class="course-card-image">
-
-                            <img
-                                src="../assets/images/course_web.svg"
-                                alt="Khóa học phát triển web"
-                            >
-
+                            <img src="../assets/images/course_web.svg" alt="Khóa học phát triển web">
                         </div>
 
                         <div class="course-card-body">
-
-                            <span class="course-category">
-                                Phát triển Web
-                            </span>
-
-                            <h3 class="course-card-title">
-                                Thiết kế Website với HTML & CSS
-                            </h3>
-
+                            <span class="course-category">Phát triển Web</span>
+                            <h3 class="course-card-title">Thiết kế Website với HTML & CSS</h3>
                             <p class="course-card-description">
                                 Xây dựng giao diện website từ những
                                 kiến thức HTML và CSS cơ bản
@@ -425,463 +234,285 @@
                             </p>
 
                             <div class="course-meta">
-                                <span>📖 10 bài học</span>
-                                <span>⏱ 12 giờ</span>
+                                <span><i class="fa-solid fa-book-open"></i> 10 bài học</span>
+                                <span><i class="fa-regular fa-clock"></i> 12 giờ</span>
                             </div>
 
                             <div class="course-card-footer">
-
-                                <span class="course-price">
-                                    Miễn phí
-                                </span>
-
-                                <a href="course_detail.html"
-                                    class="course-link">
-                                    Chi tiết →
-                                </a>
-
+                                <span class="course-price">279.000đ</span>
+                                <a href="course_detail.html?id=web" class="course-link">Chi tiết <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
-
                         </div>
-
                     </article>
-
                 </div>
-
             </div>
-
         </section>
 
-
         <!-- =================================================
-             6. LEARNING ROADMAP
+             5. LỘ TRÌNH HỌC TẬP (LEARNING ROADMAP)
         ================================================== -->
-
         <section class="roadmap-section section">
-
             <div class="container">
-
                 <div class="section-heading center">
-
-                    <span class="section-label">
-                        LỘ TRÌNH HỌC TẬP
-                    </span>
-
-                    <h2 class="section-title">
-                        Bắt đầu từ đâu?
-                    </h2>
-
+                    <span class="section-label">LỘ TRÌNH HỌC TẬP</span>
+                    <h2 class="section-title">Bắt đầu từ đâu?</h2>
                     <p class="section-description">
                         Từng bước xây dựng nền tảng và phát triển
                         kỹ năng lập trình của bạn.
                     </p>
-
                 </div>
 
 
                 <div class="roadmap-grid">
-
                     <article class="roadmap-card">
-
-                        <span class="roadmap-number">01</span>
-
-                        <div class="roadmap-icon">🌱</div>
-
+                        <div class="roadmap-top">
+                            <span class="roadmap-number">01</span>
+                            <div class="roadmap-icon"><i class="fa-solid fa-seedling"></i></div>
+                        </div>
                         <h3>Làm quen lập trình</h3>
-
                         <p>
                             Tìm hiểu tư duy lập trình, thuật toán
                             và các khái niệm cơ bản.
                         </p>
-
-                        <span class="roadmap-level">
-                            Cơ bản
-                        </span>
-
+                        <span class="roadmap-level">Cơ bản</span>
                     </article>
 
-
                     <article class="roadmap-card">
-
-                        <span class="roadmap-number">02</span>
-
-                        <div class="roadmap-icon">💻</div>
-
+                        <div class="roadmap-top">
+                            <span class="roadmap-number">02</span>
+                            <div class="roadmap-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        </div>
                         <h3>Nắm vững kiến thức</h3>
-
                         <p>
                             Học ngôn ngữ lập trình, cấu trúc dữ liệu
                             và các kỹ thuật xử lý.
                         </p>
-
-                        <span class="roadmap-level">
-                            Trung cấp
-                        </span>
-
+                        <span class="roadmap-level">Trung cấp</span>
                     </article>
 
-
                     <article class="roadmap-card">
-
-                        <span class="roadmap-number">03</span>
-
-                        <div class="roadmap-icon">🧠</div>
-
+                        <div class="roadmap-top">
+                            <span class="roadmap-number">03</span>
+                            <div class="roadmap-icon"><i class="fa-solid fa-brain"></i></div>
+                        </div>
                         <h3>Rèn luyện kỹ năng</h3>
-
                         <p>
                             Giải quyết các bài toán, thực hành
                             và tối ưu chương trình.
                         </p>
-
-                        <span class="roadmap-level">
-                            Nâng cao
-                        </span>
-
+                        <span class="roadmap-level">Nâng cao</span>
                     </article>
 
-
                     <article class="roadmap-card">
-
-                        <span class="roadmap-number">04</span>
-
-                        <div class="roadmap-icon">🚀</div>
-
+                        <div class="roadmap-top">
+                            <span class="roadmap-number">04</span>
+                            <div class="roadmap-icon"><i class="fa-solid fa-rocket"></i></div>
+                        </div>
                         <h3>Phát triển dự án</h3>
-
                         <p>
                             Vận dụng kiến thức để xây dựng
                             sản phẩm và tham gia thử thách.
                         </p>
-
-                        <span class="roadmap-level">
-                            Ứng dụng
-                        </span>
-
+                        <span class="roadmap-level">Ứng dụng</span>
                     </article>
-
                 </div>
-
             </div>
-
         </section>
 
-
         <!-- =================================================
-             7. PROGRAMMING FIELDS
+             6. KHÁM PHÁ LĨNH VỰC (PROGRAMMING FIELDS)
         ================================================== -->
-
         <section class="fields-section section">
-
             <div class="container">
-
                 <div class="section-heading">
-
                     <div>
-                        <span class="section-label">
-                            KHÁM PHÁ LĨNH VỰC
-                        </span>
-
-                        <h2 class="section-title">
-                            Bạn muốn chinh phục điều gì?
-                        </h2>
-
+                        <span class="section-label">KHÁM PHÁ LĨNH VỰC</span>
+                        <h2 class="section-title">Bạn muốn chinh phục điều gì?</h2>
                         <p class="section-description">
                             Khám phá những lĩnh vực lập trình
                             phổ biến và lựa chọn hướng đi phù hợp.
                         </p>
                     </div>
-
                 </div>
 
-
                 <div class="fields-grid">
-
                     <a href="courses.html" class="field-card">
-
-                        <div class="field-icon">🌐</div>
-
+                        <div class="field-icon"><i class="fa-solid fa-globe"></i></div>
                         <h3>Phát triển Web</h3>
-
                         <p>
                             Xây dựng website và ứng dụng web
                             với các công nghệ hiện đại.
                         </p>
-
-                        <span>Khám phá →</span>
-
+                        <span>Khám phá <i class="fa-solid fa-arrow-right"></i></span>
                     </a>
 
-
                     <a href="courses.html" class="field-card">
-
-                        <div class="field-icon">📱</div>
-
+                        <div class="field-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
                         <h3>Phát triển ứng dụng</h3>
-
                         <p>
                             Tìm hiểu cách xây dựng ứng dụng
                             trên các thiết bị di động.
                         </p>
-
-                        <span>Khám phá →</span>
-
+                        <span>Khám phá <i class="fa-solid fa-arrow-right"></i></span>
                     </a>
 
-
                     <a href="courses.html" class="field-card">
-
-                        <div class="field-icon">🤖</div>
-
+                        <div class="field-icon"><i class="fa-solid fa-robot"></i></div>
                         <h3>Trí tuệ nhân tạo</h3>
-
                         <p>
                             Tiếp cận AI, học máy và những
                             ứng dụng của trí tuệ nhân tạo.
                         </p>
-
-                        <span>Khám phá →</span>
-
+                        <span>Khám phá <i class="fa-solid fa-arrow-right"></i></span>
                     </a>
 
-
                     <a href="courses.html" class="field-card">
-
-                        <div class="field-icon">⚙️</div>
-
+                        <div class="field-icon"><i class="fa-solid fa-gears"></i></div>
                         <h3>Thuật toán</h3>
-
                         <p>
                             Rèn luyện tư duy logic,
                             cấu trúc dữ liệu và giải quyết vấn đề.
                         </p>
-
-                        <span>Khám phá →</span>
-
+                        <span>Khám phá <i class="fa-solid fa-arrow-right"></i></span>
                     </a>
-
                 </div>
-
             </div>
-
         </section>
 
-
         <!-- =================================================
-             8. BENEFITS SECTION
+             7. LÝ DO CHỌN EDUCODE (BENEFITS SECTION)
         ================================================== -->
-
         <section class="benefits-section section">
-
             <div class="container">
-
                 <div class="section-heading center">
-
-                    <span class="section-label">
-                        TẠI SAO CHỌN EDUCODE?
-                    </span>
-
-                    <h2 class="section-title">
-                        Học tập hiệu quả hơn mỗi ngày
-                    </h2>
-
+                    <span class="section-label">TẠI SAO CHỌN EDUCODE?</span>
+                    <h2 class="section-title">Học tập hiệu quả hơn mỗi ngày</h2>
                     <p class="section-description">
                         EduCode mang đến môi trường học tập
                         kết hợp giữa kiến thức và thực hành.
                     </p>
-
                 </div>
 
-
                 <div class="benefits-grid">
-
                     <article class="benefit-card">
-
-                        <div class="benefit-icon">🎯</div>
-
+                        <div class="benefit-icon"><i class="fa-solid fa-bullseye"></i></div>
                         <h3>Lộ trình rõ ràng</h3>
-
                         <p>
                             Nội dung được tổ chức theo từng cấp độ,
                             giúp người học dễ dàng theo dõi
                             quá trình phát triển.
                         </p>
-
                     </article>
 
-
                     <article class="benefit-card">
-
-                        <div class="benefit-icon">⌨️</div>
-
+                        <div class="benefit-icon"><i class="fa-solid fa-keyboard"></i></div>
                         <h3>Thực hành thường xuyên</h3>
-
                         <p>
                             Hệ thống bài tập đa dạng giúp củng cố
                             kiến thức và rèn luyện kỹ năng
                             giải quyết vấn đề.
                         </p>
-
                     </article>
 
-
                     <article class="benefit-card">
-
-                        <div class="benefit-icon">🏆</div>
-
+                        <div class="benefit-icon"><i class="fa-solid fa-trophy"></i></div>
                         <h3>Thử thách bản thân</h3>
-
                         <p>
                             Ôn luyện kiến thức qua bài tập
                             và tự đánh giá khả năng vận dụng
                             của bản thân.
                         </p>
-
                     </article>
 
-
                     <article class="benefit-card">
-
-                        <div class="benefit-icon">📈</div>
-
+                        <div class="benefit-icon"><i class="fa-solid fa-chart-line"></i></div>
                         <h3>Tiến bộ từng bước</h3>
-
                         <p>
                             Chủ động lựa chọn nội dung học tập
                             và phát triển năng lực theo
                             mục tiêu cá nhân.
                         </p>
-
                     </article>
-
                 </div>
-
             </div>
-
         </section>
 
-
         <!-- =================================================
-             9. CALL TO ACTION
+             8. LỜI KÊU GỌI (CALL TO ACTION)
         ================================================== -->
-
         <section class="home-cta">
-
             <div class="container">
-
                 <div class="home-cta-content">
-
-                    <h2>
-                        Sẵn sàng bắt đầu hành trình lập trình?
-                    </h2>
-
+                    <h2>Sẵn sàng bắt đầu hành trình lập trình?</h2>
                     <p>
                         Khám phá khóa học, thực hành kiến thức
                         và từng bước tạo nên những sản phẩm
                         công nghệ của riêng bạn.
                     </p>
-
-                    <a href="courses.html" class="btn btn-primary">
-                        Bắt đầu học ngay
-                    </a>
-
+                    <a href="courses.html" class="btn btn-primary">Bắt đầu học ngay</a>
                 </div>
-
             </div>
-
         </section>
-
     </main>
 
-
     <!-- =================================================
-         11. FOOTER
+         9. FOOTER
     ================================================== -->
-
     <footer class="site-footer">
-
-        <div class="container">
-
-            <div class="footer-grid">
-
-                <!-- Brand -->
-                <div class="footer-brand">
-
-                    <a href="index.html" class="brand">
-                        <span class="brand-icon">E</span>
-                        <span>Edu<span>Code</span></span>
-                    </a>
-
-                    <p>
-                        Nền tảng học lập trình trực tuyến,
-                        đồng hành cùng bạn trên hành trình
-                        khám phá và chinh phục công nghệ.
-                    </p>
-
+        <div class="footer-content">
+            <!-- Cột 1: Thương hiệu & Mạng xã hội -->
+            <div class="footer-column footer-brand">
+                <a class="brand" href="index.html">
+                    <span class="brand-icon">E</span>
+                    <span>EduCode</span>
+                </a>
+                <p>Nền tảng học lập trình trực tuyến, đồng hành cùng bạn trên hành trình khám phá và chinh phục công nghệ.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
                 </div>
-
-
-                <!-- Learning -->
-                <div class="footer-column">
-
-                    <h3>Học tập</h3>
-
-                    <a href="courses.html">Khóa học</a>
-
-                    <a href="practice.html">Bài thực hành</a>
-
-                    <a href="lesson_detail.html">Bài học</a>
-
-                </div>
-
-
-                <!-- Activities -->
-                <div class="footer-column">
-
-                    <h3>Hoạt động</h3>
-
-                    
-
-                    
-
-                    <a href="practice.html">Thử thách lập trình</a>
-
-                </div>
-
-
-                <!-- Information -->
-                <div class="footer-column">
-
-                    <h3>EduCode</h3>
-
-                    <a href="index.html">Giới thiệu</a>
-
-                    <a href="index.html">Điều khoản sử dụng</a>
-
-                    <a href="index.html">Chính sách bảo mật</a>
-
-                </div>
-
             </div>
 
-
-            <div class="footer-bottom">
-
-                <p>
-                    © 2026 EduCode. All rights reserved.
-                </p>
-
-                <p>
-                    Học tập hôm nay - Làm chủ công nghệ ngày mai.
-                </p>
-
+            <!-- Cột 2: Học tập -->
+            <div class="footer-column">
+                <h3 style="cursor: default">Học tập</h3>
+                <a href="courses.html">Khoá học</a>
+                <a href="practice.html">Luyện tập</a>
             </div>
 
+            <!-- Cột 3: Hỗ trợ -->
+            <div class="footer-column">
+                <h3 style="cursor: default">Hỗ trợ</h3>
+                <a href="#">Về chúng tôi</a>
+                <a href="#">Câu hỏi thường gặp</a>
+                <a href="#">Điều khoản sử dụng</a>
+                <a href="#">Chính sách bảo mật</a>
+            </div>
+
+            <!-- Cột 4: Liên hệ -->
+            <div class="footer-column">
+                <h3 style="cursor: default">Liên hệ</h3>
+                <div class="footer-contact">
+                    <span><i class="fa-solid fa-envelope"></i> support@educode.vn</span>
+                    <span><i class="fa-solid fa-phone"></i> 0987 654 321</span>
+                    <span><i class="fa-solid fa-location-dot"></i> Hà Nội, Việt Nam</span>
+                </div>
+            </div>
         </div>
 
+        <div class="footer-bottom">
+            <div class="container footer-bottom__inner">
+                <span>© 2026 EduCode. All rights reserved.</span>
+                <span>Học tập hôm nay - Làm chủ công nghệ ngày mai</span>
+            </div>
+        </div>
     </footer>
 
 
+    <script src="../js/course_data.js"></script>
+    <script src="../js/auth_cart.js"></script>
 </body>
 
 </html>
