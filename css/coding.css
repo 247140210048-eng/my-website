@@ -57,20 +57,11 @@
     color: var(--primary-color);
 }
 
-
-
-
-
-
-
-
-
 .coding-header-right {
     display: flex;
     align-items: center;
     gap: 10px;
 }
-
 
 /* =====================================================
    3. CODING WORKSPACE LAYOUT
@@ -96,12 +87,6 @@
 ===================================================== */
 
 
-
-
-
-
-
-
 /* =====================================================
    5. PROBLEM PANEL
 ===================================================== */
@@ -113,9 +98,6 @@
 
     overflow-y: auto;
 }
-
-
-
 
 
 
@@ -328,7 +310,15 @@
     background-color: #FFFFFF;
 }
 
-
+#output-message {
+    margin: 0;
+    min-height: 150px;
+    padding: 18px;
+    background-color: #FFFFFF;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+}
 
 
 
@@ -473,7 +463,6 @@
 .sample-test__columns>div {min-width:0;padding:10px 12px;background:#f1f5f9;border-radius:7px}
 .sample-test__columns small {display:block;color:#64748b;font-size:10px;font-weight:800;letter-spacing:.08em;margin-bottom:6px}
 .sample-test__columns pre {margin:0;color:#0f172a;font:13px/1.5 Consolas,monospace;white-space:pre-wrap}
-.sample-tests__note {font-size:11px;line-height:1.55;color:#64748b;margin:13px 0 0}
 @media (max-width:560px) {.sample-tests__heading {flex-direction:column}.sample-test__columns {grid-template-columns:1fr}}
 
 
@@ -559,3 +548,100 @@ body:has(.coding-workspace) { min-height:100vh; background:#f1f5f9; }
 .easy { color:#15803d; background:#dcfce7; }
 
 .editor-action-buttons button:disabled{opacity:.48;cursor:not-allowed;transform:none;box-shadow:none}.editor-line-numbers{white-space:pre;display:flex;flex-direction:column}.editor-line-numbers span{display:block}
+
+
+/* =========================================================
+   WORKSPACE REFINEMENT – bố cục coding gọn, rõ và dễ thao tác
+   Chỉ tinh chỉnh trình bày; giữ nguyên cấu trúc/ID phục vụ JS.
+========================================================= */
+body:has(.coding-workspace) {
+    min-height: 100vh;
+    background: #eef2f8;
+    color: #172033;
+}
+.coding-header {
+    min-height: 68px;
+    padding: 10px clamp(16px, 3vw, 36px);
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) minmax(220px, 1fr) minmax(160px, 1fr);
+    align-items: center;
+    gap: 18px;
+    background: rgba(255,255,255,.97);
+    border-bottom: 1px solid #dce4ef;
+    box-shadow: 0 4px 18px rgba(15,23,42,.045);
+}
+.coding-header-left,.coding-header-right {display:flex;align-items:center;gap:16px;min-width:0}
+.coding-header-center {align-items:center;gap:2px}
+.coding-header-right {justify-content:flex-end}
+.coding-back {color:#64748b;font-size:13px;font-weight:600;white-space:nowrap}
+.coding-back:hover {color:#2563eb}
+.coding-workspace {
+    width:min(1600px, calc(100% - 40px));
+    min-height:calc(100vh - 116px);
+    margin:22px auto;
+    padding:0;
+    display:grid;
+    grid-template-columns:minmax(320px, .88fr) minmax(0, 1.12fr);
+    align-items:stretch;
+    gap:20px;
+}
+.problem-panel,.editor-panel {
+    border:1px solid #dce4ef;
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(15,23,42,.055);
+    background:#fff;
+}
+.problem-panel-header {padding:19px 22px;background:linear-gradient(180deg,#fff,#fbfcff)}
+.problem-panel-header h1 {font-size:18px;line-height:1.4;margin:0}
+.problem-panel-content {padding:22px 24px;scrollbar-color:#cbd5e1 transparent}
+.problem-information {gap:9px 16px;padding:11px 13px;margin-bottom:22px;border-radius:10px;background:#f5f8fd;color:#64748b}
+.problem-description {margin-bottom:23px}
+.problem-description h2 {display:flex;align-items:center;gap:9px;margin-bottom:10px;font-size:15px;font-weight:750}
+.problem-description h2::before {content:"";width:4px;height:17px;border-radius:4px;background:#3b82f6}
+.problem-description p {font-size:13px;line-height:1.85;color:#526176}
+.example-table {border-radius:11px;background:#f8fafc}
+.example-column {padding:14px}
+.example-column pre {margin:0;padding:12px;border-radius:8px;background:#eef2f7;color:#172033;font-size:13px}
+.problem-formula {border:1px solid #dbeafe;font-size:15px}
+.problem-hint {border-color:#fde68a;background:#fffbeb}
+.problem-hint>div {padding-top:8px;color:#64748b;font-size:13px;line-height:1.8}
+.problem-topic-tags span {font-weight:600}
+.editor-panel {min-height:650px}
+.editor-toolbar {padding:12px 16px;background:#fff;border-bottom:1px solid #e5eaf1}
+.editor-toolbar-left,.editor-toolbar-right {gap:10px}
+.editor-tool-button {border-radius:8px;padding:8px 12px;background:#f8fafc;font-weight:650}
+.editor-tool-button:hover {background:#eff6ff}
+.editor-area {min-height:440px;background:#0b1220}
+.editor-title {padding:11px 17px;background:#172235;color:#cbd5e1}
+.editor-code-container {min-height:400px;background:#0b1220}
+.editor-line-numbers {padding-top:20px;background:#111c2d;border-right-color:#263449}
+.editor-code-container textarea,.editor-code-container pre,.editor-code-container code {font-size:13px;line-height:1.75}
+.output-tabs {background:#f8fafc;padding:0 18px}
+.output-content {min-height:150px;background:#fff}
+.coding-footer {display:flex;justify-content:space-between;gap:16px;padding:15px clamp(20px,3vw,40px);color:#94a3b8;font-size:12px;background:#111c2d}
+@media (max-width:1050px) {
+ .coding-header {grid-template-columns:1fr 1fr}
+ .coding-header-center {grid-column:1/-1;grid-row:2;align-items:flex-start;text-align:left}
+ .coding-workspace {grid-template-columns:minmax(280px,.85fr) minmax(0,1.15fr);width:calc(100% - 28px);gap:14px}
+}
+@media (max-width:760px) {
+ .coding-header {display:flex;flex-wrap:wrap;padding:12px 16px;gap:12px}
+ .coding-header-left {flex:1 1 auto;flex-wrap:wrap;gap:10px}
+ .coding-header-center {order:3;flex:1 0 100%;align-items:flex-start;text-align:left}
+ .coding-header-right {margin-left:auto}
+ .coding-workspace {width:calc(100% - 24px);margin:14px auto;grid-template-columns:1fr;min-height:0}
+ .problem-panel {min-height:0;max-height:none}
+ .editor-panel {min-height:580px}
+ .problem-panel-content {padding:18px}
+ .editor-area {min-height:380px}
+}
+@media (max-width:480px) {
+ .coding-divider {display:none}
+ .coding-header-right .btn {padding:8px 11px;font-size:12px}
+ .problem-panel-header {padding:15px 17px}
+ .example-table {grid-template-columns:1fr}
+ .example-column + .example-column {border-left:0;border-top:1px solid var(--border-color)}
+ .editor-toolbar {align-items:flex-start}
+ .editor-toolbar-right {width:100%;justify-content:flex-start}
+ .coding-footer {flex-direction:column;gap:4px}
+}
