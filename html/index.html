@@ -36,7 +36,15 @@
             <nav class="main-nav" aria-label="Điều hướng chính">
                 <a class="nav-link active" href="index.html">Trang chủ</a>
                 <a class="nav-link" href="courses.html">Khóa học</a>
-                <a class="nav-link" href="practice.html">Luyện tập</a>
+                <div class="nav-dropdown">
+                    <a class="nav-link" href="practice.html">Luyện tập <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="practice.html?language=C%2B%2B#exercise-library">Bài tập C++</a>
+                        <a href="practice.html?language=C#exercise-library">Bài tập C</a>
+                        <a href="practice.html?language=Python#exercise-library">Bài tập Python</a>
+                        <a href="practice.html#exercise-library">Tất cả bài tập</a>
+                    </div>
+                </div>
                 <div class="nav-dropdown">
                     <a class="nav-link" style="cursor: default;">Hỗ trợ <i class="fa-solid fa-caret-down"></i></a>
                     <div class="dropdown-content">
