@@ -1,0 +1,153 @@
+/* =========================================================
+   ABOUT PAGE STYLES (about.css)
+========================================================= */
+
+/* 1. Hero Section */
+.about-hero {
+  background: linear-gradient(180deg, #eff6ff 0%, var(--ec-bg) 100%);
+  padding: 64px 0 40px;
+  text-align: center;
+  border-bottom: 1px solid var(--ec-line);
+}
+
+.about-hero__inner {
+  max-width: 760px;
+}
+
+.about-hero h1 {
+  margin: 0 0 18px;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.25;
+  color: var(--ec-ink);
+}
+
+.about-hero h1 span {
+  color: var(--ec-primary);
+}
+
+.about-hero__desc {
+  margin: 0 auto;
+  color: var(--ec-muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* 2. Values Grid */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.about-card {
+  background: var(--ec-surface);
+  border: 1px solid var(--ec-line);
+  border-radius: var(--ec-radius);
+  padding: 28px 24px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ec-shadow);
+}
+
+.about-card__icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--ec-primary-soft);
+  color: var(--ec-primary);
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.about-card h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: var(--ec-ink);
+}
+
+.about-card p {
+  margin: 0;
+  color: var(--ec-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* Stats Bar */
+.about-stats {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  background: var(--ec-surface);
+  border: 1px solid var(--ec-line);
+  border-radius: var(--ec-radius);
+  padding: 28px;
+  text-align: center;
+}
+
+.stat-item strong {
+  display: block;
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--ec-primary);
+  line-height: 1.2;
+}
+
+.stat-item span {
+  font-size: 14px;
+  color: var(--ec-muted);
+  font-weight: 600;
+}
+
+/* 3. Call to Action */
+.about-cta {
+  padding-bottom: 20px;
+}
+
+.about-cta__box {
+  background: var(--ec-surface);
+  border: 1px solid var(--ec-line);
+  border-radius: var(--ec-radius);
+  padding: 44px 24px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-cta__box h2 {
+  margin: 0 0 10px;
+  font-size: clamp(22px, 3vw, 28px);
+  color: var(--ec-ink);
+}
+
+.about-cta__box p {
+  margin: 0 auto 24px;
+  max-width: 560px;
+  color: var(--ec-muted);
+}
+
+.about-cta__actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-stats {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
