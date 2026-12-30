@@ -154,7 +154,8 @@ window.EDUCODE_COURSES = [
       "Nắm được kiến thức cốt lõi của bắt đầu với python",
       "Nắm được kiến thức cốt lõi của điều khiển luồng",
       "Nắm được kiến thức cốt lõi của hàm và cấu trúc dữ liệu"
-    ]
+    ],
+    "price": 299000
   },
   {
     "id": "cpp",
@@ -311,7 +312,8 @@ window.EDUCODE_COURSES = [
       "Nắm được kiến thức cốt lõi của cấu trúc chương trình c++",
       "Nắm được kiến thức cốt lõi của điều kiện và vòng lặp",
       "Nắm được kiến thức cốt lõi của hàm và dữ liệu dạng mảng"
-    ]
+    ],
+    "price": 329000
   },
   {
     "id": "web",
@@ -470,7 +472,8 @@ window.EDUCODE_COURSES = [
       "Nắm được kiến thức cốt lõi của nền tảng html",
       "Nắm được kiến thức cốt lõi của tạo kiểu và bố cục",
       "Nắm được kiến thức cốt lõi của hoàn thiện giao diện"
-    ]
+    ],
+    "price": 279000
   },
   {
     "id": "javascript",
@@ -629,7 +632,8 @@ window.EDUCODE_COURSES = [
       "Nắm được kiến thức cốt lõi của ngôn ngữ javascript",
       "Nắm được kiến thức cốt lõi của điều khiển và hàm",
       "Nắm được kiến thức cốt lõi của dom và tương tác"
-    ]
+    ],
+    "price": 299000
   },
   {
     "id": "algorithm",
@@ -788,7 +792,8 @@ window.EDUCODE_COURSES = [
       "Nắm được kiến thức cốt lõi của tư duy thuật toán",
       "Nắm được kiến thức cốt lõi của sắp xếp và cấu trúc tuyến tính",
       "Nắm được kiến thức cốt lõi của cấu trúc dữ liệu và vận dụng"
-    ]
+    ],
+    "price": 359000
   },
   {
     "id": "java",
@@ -945,7 +950,8 @@ window.EDUCODE_COURSES = [
       "Nắm được kiến thức cốt lõi của nền tảng java",
       "Nắm được kiến thức cốt lõi của điều khiển và phương thức",
       "Nắm được kiến thức cốt lõi của lập trình hướng đối tượng"
-    ]
+    ],
+    "price": 329000
   },
   {
     "id": "database",
@@ -1104,7 +1110,8 @@ window.EDUCODE_COURSES = [
       "Nắm được kiến thức cốt lõi của cơ sở dữ liệu quan hệ",
       "Nắm được kiến thức cốt lõi của truy vấn dữ liệu",
       "Nắm được kiến thức cốt lõi của thao tác và an toàn dữ liệu"
-    ]
+    ],
+    "price": 299000
   },
   {
     "id": "ai",
@@ -1267,6 +1274,7 @@ window.EDUCODE_COURSES = [
       "Nắm được kiến thức cốt lõi của tổng quan trí tuệ nhân tạo",
       "Nắm được kiến thức cốt lõi của quy trình xây dựng mô hình",
       "Nắm được kiến thức cốt lõi của đánh giá và ứng dụng"
-    ]
+    ],
+    "price": 399000
   }
 ];

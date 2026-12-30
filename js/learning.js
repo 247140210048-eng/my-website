@@ -15,7 +15,13 @@ document.addEventListener("DOMContentLoaded", () => {
     setText("course-title", course.title); setText("course-description", course.description);
     setText("sidebar-title", course.title); setText("sidebar-course-title", course.title);
     setText("course-meta", `${total} bài học  ·  ${course.hours} giờ  ·  ${course.level}`);
-    setText("sidebar-meta", `${total} bài học\n${course.hours} giờ học\nTrình độ: ${course.level}`);
+    setText("sidebar-meta", `${total} bài học · ${course.hours} giờ học · Trình độ: ${course.level}`);
+    const purchaseBox = document.createElement("div");
+    purchaseBox.className = "course-purchase";
+    purchaseBox.dataset.courseId = course.id;
+    purchaseBox.innerHTML = `<strong class="course-purchase__price">${Number(course.price || 0).toLocaleString("vi-VN")}đ</strong><div class="course-purchase__actions"><button type="button" class="btn btn-primary ec-buy-now" data-course-id="${course.id}">Mua ngay</button><button type="button" class="btn btn-outline ec-add-cart" data-course-id="${course.id}">Thêm vào giỏ hàng</button></div>`;
+    const sidebar = document.querySelector(".learning-sidebar .sidebar-card");
+    if (sidebar) sidebar.insertBefore(purchaseBox, sidebar.querySelector(".btn"));
     const image = document.getElementById("course-illustration"); if (image) { image.src = `../assets/images/${course.image}`; image.alt = `Minh họa ${course.title}`; }
     const outcomes = document.getElementById("course-outcomes");
     if (outcomes) outcomes.innerHTML = course.outcomes.map(x => `<li>${escapeHTML(x)}</li>`).join("");
@@ -25,6 +31,27 @@ document.addEventListener("DOMContentLoaded", () => {
     return;
   }
   const lessonId = params.get("lesson");
+  const account = window.EDUCODE_ACCOUNT;
+  const hasAccess = Boolean(account && account.ownsCourse(course.id));
+  if (!hasAccess) {
+    const main = document.querySelector(".learning-page .container");
+    if (main) {
+      main.innerHTML = `
+        <nav class="breadcrumb"><a href="index.html">Trang chủ</a><span>/</span><a href="courses.html">Khóa học</a><span>/</span><a href="course_detail.html?id=${encodeURIComponent(course.id)}">${escapeHTML(course.title)}</a><span>/</span><span>Bài học</span></nav>
+        <section class="course-locked-card">
+          <div class="course-locked-icon">🔒</div>
+          <span class="eyebrow">NỘI DUNG ĐANG KHÓA</span>
+          <h1>Bạn chưa sở hữu khóa học này</h1>
+          <p>Mục lục khóa học được xem tự do. Để truy cập lý thuyết, ví dụ và bài tập của từng bài học, bạn cần mua khóa học trước.</p>
+          <div class="course-locked-actions">
+            <a class="btn btn-outline" href="course_detail.html?id=${encodeURIComponent(course.id)}">Xem mục lục khóa học</a>
+            <button type="button" class="btn btn-primary ec-buy-now" data-course-id="${course.id}">Mua khóa học – ${Number(course.price || 0).toLocaleString("vi-VN")}đ</button>
+          </div>
+          <p class="course-locked-note">Nếu bạn đã mua khóa học bằng tài khoản khác, hãy đăng nhập đúng tài khoản đã mua.</p>
+        </section>`;
+    }
+    return;
+  }
   const lessonIndex = allLessons.findIndex(x => x.id === lessonId);
   const current = allLessons[lessonIndex >= 0 ? lessonIndex : 0];
   const lessonUrl = item => `lesson_detail.html?course=${course.id}&lesson=${item.id}`;

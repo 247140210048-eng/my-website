@@ -1,6 +1,145 @@
 <!DOCTYPE html>
-<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Lộ trình và nội dung chi tiết các khóa học lập trình EduCode."><title>Chi tiết khóa học | EduCode</title><link rel="stylesheet" href="../css/common.css"><link rel="stylesheet" href="../css/learning.css"></head>
-<body><header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-icon">E</span><span>EduCode</span></a><nav class="main-nav" aria-label="Điều hướng chính"><a class="nav-link" href="index.html">Trang chủ</a><a class="nav-link active" href="courses.html">Khóa học</a><a class="nav-link" href="practice.html">Bài tập</a></nav><a class="btn btn-primary header-cta" href="practice.html">Luyện tập</a></div></header>
-<main class="learning-page"><div class="container"><nav class="breadcrumb"><a href="index.html">Trang chủ</a><span>/</span><a href="courses.html">Khóa học</a><span>/</span><span id="crumb-course">Chi tiết</span></nav><section class="learning-hero"><div class="learning-hero__text"><span class="eyebrow" id="course-category"></span><h1 id="course-title">Đang tải khóa học...</h1><p id="course-description"></p><div class="learning-meta" id="course-meta"></div></div><img id="course-illustration" src="../assets/images/course_python.svg" alt="Minh họa nội dung khóa học"></section>
-<section class="learning-columns"><div class="learning-main"><section class="learning-panel"><h2>Mục tiêu sau khóa học</h2><ul id="course-outcomes" class="outcome-list"></ul></section><section class="learning-panel"><div class="panel-heading"><div><span class="eyebrow">LỘ TRÌNH HỌC TẬP</span><h2>Nội dung khóa học</h2><p>Chọn từng bài để mở phần lý thuyết, ví dụ và nhiệm vụ vận dụng.</p></div><span class="lesson-count" id="lesson-count"></span></div><div id="curriculum" class="curriculum"></div></section></div><aside class="learning-sidebar"><div class="sidebar-card"><span class="eyebrow">THÔNG TIN KHÓA HỌC</span><h3 id="sidebar-title"></h3><div id="sidebar-meta"></div><a class="btn btn-primary btn-block" href="#curriculum">Bắt đầu học</a><a class="btn btn-outline btn-block" href="courses.html">Quay lại danh sách</a></div><div class="sidebar-card sidebar-note"><strong>Học hiệu quả</strong><p>Đọc lý thuyết, chạy thử ví dụ, thay đổi dữ liệu và tự hoàn thành nhiệm vụ cuối bài.</p></div></aside></section></div></main>
-<footer class="site-footer"><div class="container"><p>EduCode – Học lập trình qua lý thuyết, ví dụ và thực hành.</p></div></footer><script src="../js/course_data.js"></script><script src="../js/learning.js"></script></body></html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Lộ trình và nội dung chi tiết các khóa học lập trình EduCode.">
+    <title>Chi tiết khóa học | EduCode</title>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/learning.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <!-- Logo -->
+            <a href="index.html" class="brand">
+                <img src="../assets/images/logo-educode.png" alt="EduCode" class="brand-logo">
+            </a>
+
+            <!-- Navigation -->
+            <nav class="main-nav" aria-label="Điều hướng chính">
+                <a class="nav-link" href="index.html">Trang chủ</a>
+                <a class="nav-link active" href="courses.html">Khóa học</a>
+                <div class="nav-dropdown">
+                    <a class="nav-link" href="practice.html">Luyện tập <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="practice.html?language=C%2B%2B#exercise-library">Bài tập C++</a>
+                        <a href="practice.html?language=C#exercise-library">Bài tập C</a>
+                        <a href="practice.html?language=Python#exercise-library">Bài tập Python</a>
+                        <a href="practice.html#exercise-library">Tất cả bài tập</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <a class="nav-link" style="cursor: default;">Hỗ trợ <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#">Câu hỏi thường gặp</a>
+                        <a href="#">Điều khoản sử dụng</a>
+                        <a href="#">Chính sách bảo mật</a>
+                    </div>
+                </div>
+                <a class="nav-link" href="#">Về chúng tôi</a>
+            </nav>
+        </div>
+    </header>
+    <main class="learning-page">
+        <div class="container">
+            <nav class="breadcrumb"><a href="index.html">Trang chủ</a><span>/</span><a href="courses.html">Khóa
+                    học</a><span>/</span><span id="crumb-course">Chi tiết</span></nav>
+            <section class="learning-hero">
+                <div class="learning-hero__text"><span class="eyebrow" id="course-category"></span>
+                    <h1 id="course-title">Đang tải khóa học...</h1>
+                    <p id="course-description"></p>
+                    <div class="learning-meta" id="course-meta"></div>
+                </div><img id="course-illustration" src="../assets/images/course_python.svg"
+                    alt="Minh họa nội dung khóa học">
+            </section>
+            <section class="learning-columns">
+                <div class="learning-main">
+                    <section class="learning-panel">
+                        <h2>Mục tiêu sau khóa học</h2>
+                        <ul id="course-outcomes" class="outcome-list"></ul>
+                    </section>
+                    <section class="learning-panel">
+                        <div class="panel-heading">
+                            <div><span class="eyebrow">LỘ TRÌNH HỌC TẬP</span>
+                                <h2>Nội dung khóa học</h2>
+                                <p>Bạn có thể xem trước mục lục. Hãy mua khóa học để mở nội dung lý thuyết, ví dụ và
+                                    nhiệm vụ vận dụng của từng bài.</p>
+                            </div><span class="lesson-count" id="lesson-count"></span>
+                        </div>
+                        <div id="curriculum" class="curriculum"></div>
+                    </section>
+                </div>
+                <aside class="learning-sidebar">
+                    <div class="sidebar-card"><span class="eyebrow">THÔNG TIN KHÓA HỌC</span>
+                        <h3 id="sidebar-title"></h3>
+                        <div id="sidebar-meta"></div><a class="btn btn-primary btn-block" href="#curriculum">Bắt đầu
+                            học</a><a class="btn btn-outline btn-block" href="courses.html">Quay lại danh sách</a>
+                    </div>
+                    <div class="sidebar-card sidebar-note"><strong>Học hiệu quả</strong>
+                        <p>Đọc lý thuyết, chạy thử ví dụ, thay đổi dữ liệu và tự hoàn thành nhiệm vụ cuối bài.</p>
+                    </div>
+                </aside>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <!-- Cột 1: Thương hiệu & Mạng xã hội -->
+            <div class="footer-column footer-brand">
+                <a class="brand" href="index.html">
+                    <img src="../assets/images/logo-educode.png" alt="EduCode" class="brand-logo">
+                </a>
+                <p>Nền tảng học lập trình trực tuyến, đồng hành cùng bạn trên hành trình khám phá và chinh phục công nghệ.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+
+            <!-- Cột 2: Học tập -->
+            <div class="footer-column">
+                <h3 style="cursor: default">Học tập</h3>
+                <a href="courses.html">Khoá học</a>
+                <a href="practice.html">Luyện tập</a>
+            </div>
+
+            <!-- Cột 3: Hỗ trợ -->
+            <div class="footer-column">
+                <h3 style="cursor: default">Hỗ trợ</h3>
+                <a href="#">Về chúng tôi</a>
+                <a href="#">Câu hỏi thường gặp</a>
+                <a href="#">Điều khoản sử dụng</a>
+                <a href="#">Chính sách bảo mật</a>
+            </div>
+
+            <!-- Cột 4: Liên hệ -->
+            <div class="footer-column">
+                <h3 style="cursor: default">Liên hệ</h3>
+                <div class="footer-contact">
+                    <span><i class="fa-solid fa-envelope"></i> support@educode.com.vn</span>
+                    <span><i class="fa-solid fa-phone"></i> 0999 999 999</span>
+                    <span><i class="fa-solid fa-location-dot"></i> Xuân Hoà, Phú Thọ, Việt Nam</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom__inner">
+                <span>© 2026 EduCode. All rights reserved.</span>
+                <span>Học tập hôm nay - Làm chủ công nghệ ngày mai</span>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/course_data.js"></script>
+    <script src="../js/learning.js"></script>
+    <script src="../js/auth_cart.js"></script>
+</body>
+
+</html>

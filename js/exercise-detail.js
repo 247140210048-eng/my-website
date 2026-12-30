@@ -199,7 +199,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (outputContent) outputContent.hidden = view !== "tests";
     if (outputMessage) {
       outputMessage.hidden = view === "tests";
-      outputMessage.textContent = view === "result" ? "Chưa có kết quả thực thi. EduCode hiện cung cấp mã mẫu và test case tham khảo, chưa tích hợp trình biên dịch." : "Chưa có lịch sử nộp bài vì phiên bản này chưa có tài khoản và hệ thống lưu bài.";
+      outputMessage.textContent = view === "result" ? "Chưa có kết quả thực thi." : "Chưa có lịch sử nộp bài.";
     }
   }));
 
@@ -209,7 +209,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const headingText = createNode("div");
     headingText.append(
       createNode("h3", "", "Test case mẫu"),
-      createNode("p", "", "Các bộ dữ liệu tham khảo cho bài tập này.")
     );
     heading.append(
       headingText,
@@ -237,7 +236,6 @@ document.addEventListener("DOMContentLoaded", () => {
     tests.replaceChildren(
       heading,
       ...testCards,
-      createNode("p", "sample-tests__note", "Test case tĩnh để minh họa dữ liệu vào/ra; chưa kết nối bộ biên dịch hoặc hệ thống chấm tự động.")
     );
   }
   document.title = `${task.title} - EduCode`;
